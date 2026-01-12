@@ -15,6 +15,9 @@ from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg, NavigationToolb
 import tkinter as tk
 from tkinter import filedialog
 
+matplotlib.rcParams["font.serif"] = ["Georgia"]
+matplotlib.rcParams["font.family"] = "serif"
+
 
 def main() -> None:
     root = tk.Tk()
